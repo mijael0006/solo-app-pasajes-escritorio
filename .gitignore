@@ -1,0 +1,26 @@
+## Ignorar archivos temporales y caché de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Carpetas de compilación (equivalentes a dist/build)
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Paquetes NuGet (equivalente a node_modules)
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
+
+## Resultados de pruebas y cobertura
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## Archivos del sistema operativo
+.DS_Store
+Thumbs.db
